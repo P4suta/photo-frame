@@ -588,7 +588,7 @@ export const App = () => {
           </Show>
 
           <footer class="sidebar-footer">
-            <a href="https://github.com/P4suta/photo-frame">Source</a> ·{' '}
+            <a href="https://github.com/34dipity/photo-frame">Source</a> ·{' '}
             <a href="https://github.com/vercel/geist-font">Geist Sans</a> (
             <a href="fonts/Geist/OFL.txt">OFL 1.1</a>)
           </footer>
